@@ -25,6 +25,19 @@
   <url type="help">https://famistudio.org/doc/index.html</url>
   <content_rating type="oars-1.1"/>
   <releases>
+      <release version="4.5.5" date="2026-12-12">
+        <url>https://github.com/BleuBleu/FamiStudio/releases/tag/4.5.5</url>
+        <description>
+          <p>Changes/Fixes:</p>
+          <ul>
+            <li>Fixed issue where unused DPCM mappings were unintentionally cleared during certain paste operations</li>
+            <li>Fixed issue where VGM imports would not use periodic noise mode</li>
+            <li>Fixed issue on mobile where going to the piano roll would sometimes use incorrect scroll coordinates</li>
+            <li>Updated launch script on MacOS to try to detect dotnet in various locations (Thanks Caterpie Lyon!)</li>
+            <li>Added Polish translation (Thanks ZbyMal!)</li>
+          </ul>
+        </description>
+      </release>        
       <release version="4.5.4" date="2026-11-12">
         <url>https://github.com/BleuBleu/FamiStudio/releases/tag/4.5.4</url>
         <description>

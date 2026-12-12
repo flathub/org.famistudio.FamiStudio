@@ -27,8 +27,8 @@ modules:
       - cp -r * /app/bin/
     sources:
       - type: archive
-        url: https://github.com/BleuBleu/FamiStudio/releases/download/4.5.4/FamiStudio454-LinuxAMD64.zip
-        sha256: 35da2c4e1b4955db855008fc36c99595c07281bfff3231b6024ab1ec45ab8660
+        url: https://github.com/BleuBleu/FamiStudio/releases/download/4.5.5/FamiStudio455-LinuxAMD64.zip
+        sha256: feb48738dae44cb6d6ea0ad9878170ba08ca0ad3dbe9519c0a33a4262789bb6b
         strip-components: 0
         x-checker-data:
           is-main-source: true
